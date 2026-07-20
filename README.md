@@ -15,7 +15,6 @@ A relationship prediction application built with Next.js 16 and TypeScript.
 - TypeScript
 - Tailwind CSS
 - React 19
-- shadcn/ui components
 
 ## Getting Started
 
